@@ -53,11 +53,12 @@ const App = () => {
        <p>You the great creator...</p>
       </div>
 
-      <div className="Child1">
+      {/* <div className="Child1">
       <h1>Hello Huzaifa!</h1>
       <p>My Father name is Sajjad Awan</p>
         </div>
 
+       */}
       
       </div>
 
